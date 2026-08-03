@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Solicitud Turística | Conoce Bolivia</title>
+
+<link rel="stylesheet" href="contacto.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="hero">
+
+<div class="overlay"></div>
+
+<div class="hero-texto">
+
+<span>CONOCE BOLIVIA</span>
+
+<h1>
+
+Solicita tu Experiencia Turística
+
+</h1>
+
+<p>
+
+¿Deseas información sobre destinos, paquetes turísticos
+o reservar un paseo? Completa el formulario y nos
+pondremos en contacto contigo.
+
+</p>
+
+</div>
+
+</header>
+
+<section class="contacto">
+
+<div class="informacion">
+
+<h2>Información Turística</h2>
+
+<p>
+
+Nuestro equipo está listo para ayudarte a planificar
+tu viaje por Cochabamba.
+
+</p>
+
+<div class="dato">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<div>
+
+<h3>Ubicación</h3>
+
+<p>La Paz, Bolivia</p>
+
+</div>
+
+</div>
+
+<div class="dato">
+
+<i class="fa-solid fa-phone"></i>
+
+<div class="detalle">
+
+<h3>Teléfono</h3>
+
+<p>+591 63092686<br>Matias Quispe</p>
+
+<p>+591 64020854<br>César Castaño</p>
+
+</div>
+
+</div>
+
+<div class="dato">
+
+<i class="fa-solid fa-envelope"></i>
+
+<div class="detalle">
+
+<h3>Correo</h3>
+
+<p>turismobolivia<br>creadoresweb@gmail.com</p>
+
+</div>
+
+</div>
+
+<div class="dato">
+
+<i class="fa-solid fa-clock"></i>
+
+<div>
+
+<h3>Horario</h3>
+
+<p>Lunes a Viernes<br>08:00 - 18:00</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="formulario">
+
+<form class="form-register" id="tourForm" action="https://formspree.io/f/xpqgvakw" method="POST">
+
+<div class="grupo">
+
+<label>Nombre Completo</label>
+
+<input type="text" id="nombre" required name="nombre">
+
+</div>
+
+<div class="grupo">
+
+<label>Correo Electrónico</label>
+
+<input type="email" id="correo" required name="correo">
+
+</div>
+
+<div class="grupo">
+
+<label>Teléfono</label>
+
+<input type="tel" id="telefono" required name="telefono" pattern="[0-9]{8,15}" placeholder="Ingrese su número de teléfono">
+
+</div>
+
+<div class="grupo">
+
+<label>Departamento de Interés</label>
+
+<select type="text" id="departamento" name="departamento">
+
+<option>Cochabamba</option>
+
+<option>La Paz</option>
+
+<option>Santa Cruz</option>
+
+<option>Oruro</option>
+
+<option>Potosí</option>
+
+<option>Tarija</option>
+
+<option>Beni</option>
+
+<option>Pando</option>
+
+<option>Chuquisaca</option>
+
+</select>
+
+</div>
+
+<div class="grupo">
+
+<label>Tipo de Solicitud</label>
+
+<select type="text" id="tipo" name="tipo">
+
+<option>Información Turística</option>
+
+<option>Reserva de Paseo</option>
+
+<option>Cotización</option>
+
+<option>Guía Turístico</option>
+
+<option>Hospedaje</option>
+
+<option>Otro</option>
+
+</select>
+
+</div>
+
+<div class="grupo">
+
+<label>Fecha del Viaje</label>
+
+<input type="date" id="fecha" name="fecha">
+
+</div>
+
+<div class="grupo">
+
+<label>Número de Personas</label>
+
+<input type="number" id="personas" min="1" value="1" name="personas">
+
+</div>
+
+<div class="grupo mensaje">
+
+<label>Mensaje</label>
+
+<textarea
+id="mensaje"
+rows="6"
+placeholder="Escribe aquí tu consulta..." name="mensaje"></textarea>
+
+</div>
+
+<button type="submit">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+Enviar Solicitud
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<script src="contacto.js"></script>
+
+</body>
+
+</html>
